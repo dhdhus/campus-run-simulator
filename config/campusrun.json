@@ -1,0 +1,8 @@
+{
+  "instances": [0],
+  "mumuDir": "auto",
+  "startEmulator": true,
+  "prepareDevice": true,
+  "openBrowser": true,
+  "startTimeoutSeconds": 90
+}

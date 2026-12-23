@@ -1,0 +1,39 @@
+# Runtime payloads and package-manager state
+app/runtime/
+app/node_modules/
+node_modules/
+
+# Local configuration, logs and consent state
+logs/
+settings.json
+consent.json
+*.log
+.env
+.env.*
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+
+# Device dumps, account snapshots, databases and signing material
+account_snapshots/
+*.apk
+*.xapk
+*.apks
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.keystore
+*.jks
+*.pem
+*.key
+*.bak
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
