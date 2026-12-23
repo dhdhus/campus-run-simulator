@@ -1,8 +1,8 @@
 {
   "targetDistance": 2000,
   "speed": 12,
-  "startLat": 0.0,
-  "startLon": 0.0,
+  "startLat": 21.6581736,
+  "startLon": 110.8267683,
   "routeType": "track_400",
   "routeBearing": 45,
   "trackBearing": 0,

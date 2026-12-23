@@ -662,8 +662,8 @@ let targetDistance = 2000, speedKmh = 10, timerId = null;
 // 服务端以为只过了 100 秒、App 那边真实过了 130 秒，距离固定、时间变长 → 配速被拖慢。
 // 所以按墙钟推进：dt 取真实毫秒差，距离按 dt 积分。
 let runStartMs = 0, lastTickMs = 0, tickCount = 0;
-// 默认起点：Null Island 通用占位坐标（GCJ02）；请通过设置填入你有权使用的测试位置。
-let startLat = 0.0, startLon = 0.0;
+// 默认起点：广东茂名农林科技职业学院 400m 操场（GCJ02）
+let startLat = 21.6581736, startLon = 110.8267683;
 let currentLat = startLat, currentLon = startLon;
 let routeType = "track_400", routeBearing = 45, trackBearing = 90;
 let customWaypoints = [];
@@ -1741,7 +1741,7 @@ function saveSettings() {
 
 let simState = {
     targetDistance: 2000, speed: 10,
-    startLat: 0.0, startLon: 0.0,
+    startLat: 21.6581736, startLon: 110.8267683,
     routeType: "track_400", routeBearing: 45, trackBearing: 90,
     customWaypoints: [],
     customDistance: 2000, realismEnabled: false,

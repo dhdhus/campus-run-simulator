@@ -500,8 +500,8 @@ def ensure_root():
     return False
 
 
-START_LAT = 0.0
-START_LON = 0.0
+START_LAT = 21.6581736
+START_LON = 110.8267683
 
 
 def _ensure_provider(name, sat=False, alt=True, spd=True, brg=True, acc="5"):

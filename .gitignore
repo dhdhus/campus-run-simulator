@@ -6,6 +6,7 @@ node_modules/
 # Local configuration, logs and consent state
 logs/
 settings.json
+settings.[0-9]*.json
 consent.json
 *.log
 .env
