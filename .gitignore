@@ -1,5 +1,8 @@
 # Runtime payloads and package-manager state
 app/runtime/
+app/.runtime-staging*/
+app/.runtime-backup*/
+scripts/.cache/
 app/node_modules/
 node_modules/
 
